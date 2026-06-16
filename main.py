@@ -1,4 +1,4 @@
-from Clases.Cuadratica import Cuadratica
+
 import numpy as np
 
 import os
